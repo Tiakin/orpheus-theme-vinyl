@@ -1,6 +1,6 @@
 # Orpheus Theme: Vinyl
 
-A warm, analog-inspired theme with a spinning vinyl record for [Orpheus](https://github.com/collectif-pixel/orpheus).
+A warm, analog-inspired theme with a spinning vinyl record for [Orpheus](https://github.com/Tiakin/orpheus).
 
 ## Preview
 

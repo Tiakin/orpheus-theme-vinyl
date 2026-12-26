@@ -1,11 +1,13 @@
 {
-  "name": "orpheus-theme-vinyl",
-  "version": "1.1.0",
+  "name": "Vinyl",
+  "version": "1.1.1",
   "description": "Spinning vinyl record theme for Orpheus",
-  "author": "littlemorphee",
+  "author": "littlemorphee & Tiakin",
   "license": "MIT",
-  "orpheus": {
-    "displayName": "Vinyl",
-    "author": "littlemorphee"
-  }
+  "keywords": [
+    "retro",
+    "vinyl",
+    "analog",
+    "animated"
+  ]
 }
